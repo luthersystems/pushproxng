@@ -5,7 +5,7 @@ FROM luthersystems/build-harden:v0.1.60@sha256:43e503748b19601c5e7f9107334d856cb
 
 # Build the proxy with the Go of the pinned buildenv release, so the binary
 # gets the current Go standard library security fixes.
-FROM luthersystems/build-go:v0.1.60@sha256:699e3406416fd53818296f17b1398250601822bdce7911b346d4d2dc2c9c6a7c AS build
+FROM luthersystems/build-go:v0.1.71@sha256:d7df63ea584de93f3e55483409f64b6e17bd02a96b7838f0dc107e66f3deee7c AS build
 USER root
 WORKDIR /src
 COPY go.mod go.sum ./
